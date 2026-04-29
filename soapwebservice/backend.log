@@ -1,0 +1,33 @@
+2026-04-29 18:57:06,780 - __main__ - INFO - Loaded 0 students from XML
+2026-04-29 18:57:06,780 - __main__ - INFO - StudentDataStore initialized
+2026-04-29 18:57:06,808 - __main__ - INFO - ============================================================
+2026-04-29 18:57:06,810 - __main__ - INFO - Starting SOAP Student Management Service
+2026-04-29 18:57:06,810 - __main__ - INFO - ============================================================
+2026-04-29 18:57:06,810 - __main__ - INFO - WSDL available at: http://localhost:8000/?wsdl
+2026-04-29 18:57:06,810 - __main__ - INFO - Press Ctrl+C to stop the server
+2026-04-29 18:57:06,810 - __main__ - INFO - ============================================================
+2026-04-29 18:57:16,122 - __main__ - INFO - SOAP Request received, length: 193
+/Users/govindnair/soapwebservice/backend/student_service.py:502: DeprecationWarning: Testing an element's truth value will always return True in future versions.  Use specific 'len(elem)' or 'elem is not None' test instead.
+  body_elem = root.find('.//soap:Body', namespaces) or root.find('.//Body')
+2026-04-29 18:57:16,124 - __main__ - INFO - Method called: getAllStudents
+2026-04-29 18:57:16,124 - __main__ - INFO - SOAP Call: getAllStudents
+2026-04-29 18:57:16,124 - __main__ - INFO - Activity logged: GET_ALL - Retrieved 0 students
+2026-04-29 18:57:16,124 - __main__ - INFO - All students retrieved: 0 records
+2026-04-29 18:57:16,124 - __main__ - INFO - No students found in database
+127.0.0.1 - - [29/Apr/2026 18:57:16] "POST / HTTP/1.1" 200 410
+127.0.0.1 - - [29/Apr/2026 18:59:12] "GET / HTTP/1.1" 200 3985
+127.0.0.1 - - [29/Apr/2026 18:59:12] "GET /favicon.ico HTTP/1.1" 200 3985
+127.0.0.1 - - [29/Apr/2026 18:59:25] "GET / HTTP/1.1" 200 3985
+127.0.0.1 - - [29/Apr/2026 18:59:25] "GET /favicon.ico HTTP/1.1" 200 3985
+127.0.0.1 - - [29/Apr/2026 19:00:05] "OPTIONS / HTTP/1.1" 200 0
+127.0.0.1 - - [29/Apr/2026 19:00:05] "OPTIONS / HTTP/1.1" 200 0
+2026-04-29 19:00:05,115 - __main__ - INFO - SOAP Request received, length: 252
+2026-04-29 19:00:05,116 - __main__ - INFO - Method called: getStatistics
+2026-04-29 19:00:05,116 - __main__ - INFO - SOAP Call: getStatistics
+2026-04-29 19:00:05,116 - __main__ - INFO - Statistics retrieved successfully
+127.0.0.1 - - [29/Apr/2026 19:00:05] "POST / HTTP/1.1" 200 487
+2026-04-29 19:00:05,116 - __main__ - INFO - SOAP Request received, length: 286
+2026-04-29 19:00:05,117 - __main__ - INFO - Method called: getActivityLog
+2026-04-29 19:00:05,117 - __main__ - INFO - SOAP Call: getActivityLog - limit=10
+2026-04-29 19:00:05,117 - __main__ - INFO - Activity log retrieved: 1 entries
+127.0.0.1 - - [29/Apr/2026 19:00:05] "POST / HTTP/1.1" 200 541

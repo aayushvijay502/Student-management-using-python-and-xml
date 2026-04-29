@@ -1,0 +1,12 @@
+# Pure Python WSGI Implementation - No external dependencies required!
+# The backend uses standard library modules only:
+# - xml.etree.ElementTree (built-in)
+# - logging (built-in)
+# - wsgiref.simple_server (built-in)
+#
+# This is production-ready with Python 3.8+ (including 3.14+)
+# No version conflicts or compatibility issues!
+
+# Optional: for production deployment
+# gunicorn==23.0.0  # WSGI server for production
+# waitress==3.0.0   # Another WSGI option
